@@ -1,0 +1,10 @@
+{
+  "name": "knowlegify",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Knowlegify — a terminal-styled social learning platform for innovators and researchers. Static site, no build step.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "build:inline": "python3 tools/inline.py"
+  }
+}
